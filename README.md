@@ -112,3 +112,8 @@ Unedited terminal screenshots captured during development,
 database analysis, and performance benchmarking on December 16, 2026.
 
 [View original engineering evidence](evidence/README.md)
+
+## Architecture Documentation
+
+- [System Architecture and Design Decisions](architecture/README.md)
+- [Database Architecture](architecture/database-design.md)
