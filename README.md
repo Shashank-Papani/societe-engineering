@@ -117,3 +117,10 @@ database analysis, and performance benchmarking on December 16, 2026.
 
 - [System Architecture and Design Decisions](architecture/README.md)
 - [Database Architecture](architecture/database-design.md)
+
+## Testing and Software Quality
+
+- [Testing strategy and verification results](testing/README.md)
+- 883 distinct automated test cases passed.
+- 74.64% backend statement coverage.
+- Zero observed test failures.
