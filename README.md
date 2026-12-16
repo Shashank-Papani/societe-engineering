@@ -94,3 +94,14 @@ Software Engineer | Michigan State University — Computer Science
 ## Intellectual Property
 
 This repository is intended for technical demonstration and professional portfolio purposes. Société's proprietary application source code is not publicly distributed.
+## Detailed Engineering Documentation
+
+- [Geospatial Performance Case Study](benchmarks/README.md)
+- [HTTP Benchmark Results](benchmarks/http-runs.csv)
+- [SQL Benchmark Results](benchmarks/sql-p95.csv)
+
+### Performance Comparison
+
+![API Throughput](benchmarks/charts/http-throughput.svg)
+
+![SQL Query Latency](benchmarks/charts/sql-p95.svg)

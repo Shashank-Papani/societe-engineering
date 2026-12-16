@@ -1,0 +1,4 @@
+plan_mode,baseline_ms,radius_prefilter_ms,knn_first_ms
+auto,14.647,0.89,0.827
+force_custom_plan,39.306,37.57,1.257
+force_generic_plan,15.804,1.155,1.093
