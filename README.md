@@ -124,3 +124,16 @@ database analysis, and performance benchmarking on December 16, 2026.
 - 883 distinct automated test cases passed.
 - 74.64% backend statement coverage.
 - Zero observed test failures.
+
+## Benchmark Reproducibility
+
+The benchmark scripts document the methodology behind the
+reported performance improvements.
+
+- [Benchmark scripts and execution instructions](benchmarks/scripts/README.md)
+- [Asynchronous HTTP load testing](benchmarks/scripts/http_load_test.py)
+- [SQL query comparison](benchmarks/scripts/sql_compare.py)
+- [Synthetic dataset generation](benchmarks/scripts/setup_demo.sql)
+
+The standalone SQL experiment can be reproduced without
+access to the proprietary application source code.
