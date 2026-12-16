@@ -105,3 +105,10 @@ This repository is intended for technical demonstration and professional portfol
 ![API Throughput](benchmarks/charts/http-throughput.svg)
 
 ![SQL Query Latency](benchmarks/charts/sql-p95.svg)
+
+## Original Engineering Evidence
+
+Unedited terminal screenshots captured during development,
+database analysis, and performance benchmarking on December 16, 2026.
+
+[View original engineering evidence](evidence/README.md)
